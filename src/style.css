@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-black-700: #222222;
+	--color-black-600: #3d3d3d;
+	--color-black-500: #7a7a7a;
+	--color-black-400: #a7a7a7;
+	--color-black-300: #dedede;
+	--color-black-200: #ebebeb;
+	--color-black-100: #f6f6f6;
+	--color-black-main: #222222;
+
+	--color-white-main: #ffffff;
+	--color-white-400: #eff8ff;
+
+	--color-cyan-800: #00182e;
+	--color-cyan-700: #002b50;
+	--color-cyan-600: #1f4e78;
+	--color-cyan-500: #6686a3;
+	--color-cyan-400: #002445;
+	--color-cyan-300: #d9e1e8;
+	--color-cyan-200: #e8edf1;
+	--color-cyan-100: #f2f5f7;
+	--color-cyan-main: #003666;
+
+	--color-blue-cyan: #001e39;
+
+	--color-blue-800: #00427d;
+	--color-blue-700: #004e93;
+	--color-blue-600: #1f6eb4;
+	--color-blue-500: #669ccc;
+	--color-blue-400: #99bddd;
+	--color-blue-300: #d9e6f2;
+	--color-blue-200: #e8f0f7;
+	--color-blue-100: #f2f7fb;
+	--color-blue-50: #f7fafc;
+	--color-blue-main: #005aaa;
+
+	--color-pink-800: #890f3c;
+	--color-pink-700: #d00852;
+	--color-pink-600: #ea4481;
+	--color-pink-500: #f180a9;
+	--color-pink-400: #f5aac6;
+	--color-pink-300: #fbdfea;
+	--color-pink-200: #fdecf2;
+	--color-pink-100: #fef4f8;
+	--color-pink-main: #e72b70;
+}
+
+.goodbye {
+	background-image: url(/public/assets/goodbye.png);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-repeat: no-repeat;
+}
+
+@import './tailwind_components/intro.css';
+@import './tailwind_components/news.css';
+@import './tailwind_components/cards.css';
+@import './tailwind_components/projects.css';
+@import './tailwind_components/partners.css';
+@import './tailwind_components/about.css';
+@import './tailwind_components/goodbye.css';
