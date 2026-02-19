@@ -49,6 +49,36 @@
 	--color-pink-200: #e72b701a;
 	--color-pink-100: #e72b700d;
 	--color-pink-main: #e72b70;
+
+	--color-aqua-800: #163631;
+	--color-aqua-700: #d00852;
+	--color-aqua-600: #bdf0e9d9;
+	--color-aqua-500: #bdf0e999;
+	--color-aqua-400: #bdf0e966;
+	--color-aqua-300: #bdf0e926;
+	--color-aqua-200: #bdf0e91a;
+	--color-aqua-100: #bdf0e90d;
+	--color-aqua-main: #337f73;
+
+	--color-salmon-800: #5f0f08;
+	--color-salmon-700: #8e160b;
+	--color-salmon-600: #bdf0e9d9;
+	--color-salmon-500: #bdf0e999;
+	--color-salmon-400: #bdf0e966;
+	--color-salmon-300: #bdf0e926;
+	--color-salmon-200: #bdf0e91a;
+	--color-salmon-100: #bdf0e90d;
+	--color-salmon-main: #bdf0e9;
+
+	--color-gray-800: #21252c;
+	--color-gray-700: #272b34;
+	--color-gray-600: #373d49d9;
+	--color-gray-500: #373d4999;
+	--color-gray-400: #373d4966;
+	--color-gray-300: #373d4926;
+	--color-gray-200: #373d491a;
+	--color-gray-100: #373d490d;
+	--color-gray-main: #373d49;
 }
 
 .container {
