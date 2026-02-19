@@ -1,6 +1,6 @@
 @layer components {
 	.intro {
-		@apply pt-24 pb-8 sm:pb-12;
+		@apply pt-24 pb-8 sm:pb-12 relative z-[-1];
 	}
 
 	.intro-container {
@@ -17,7 +17,7 @@
 		@apply w-max gap-2 p-2 bg-white-main relative rounded-2xl flex items-center list-none! mx-auto! max-w-full overflow-y-hidden overflow-x-auto;
 	}
 	.intro-nav__link {
-		@apply p-4 text-cyan-main! font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap px-5.25!;
+		@apply p-4 font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap px-5.25!;
 	}
 	/* .intro-nav__link.active {
 		@apply bg-blue-100;
@@ -37,6 +37,6 @@
 	}
 
 	.dropdown-item {
-		@apply p-4 text-cyan-main! font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap;
+		@apply p-4 text-gray-main font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap;
 	}
 }
