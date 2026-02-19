@@ -6,12 +6,12 @@
 	--font-roboto: 'Roboto', sans-serif;
 	--font-ibm-plex: 'IBM Plex Sans', sans-serif;
 	--color-black-700: #222222;
-	--color-black-600: #3d3d3d;
-	--color-black-500: #7a7a7a;
-	--color-black-400: #a7a7a7;
-	--color-black-300: #dedede;
-	--color-black-200: #ebebeb;
-	--color-black-100: #f6f6f6;
+	--color-black-600: #222222d9;
+	--color-black-500: #22222299;
+	--color-black-400: #22222266;
+	--color-black-300: #22222226;
+	--color-black-200: #2222221a;
+	--color-black-100: #2222220d;
 	--color-black-main: #222222;
 
 	--color-white-main: #ffffff;
@@ -19,35 +19,35 @@
 
 	--color-cyan-800: #00182e;
 	--color-cyan-700: #002b50;
-	--color-cyan-600: #1f4e78;
-	--color-cyan-500: #6686a3;
-	--color-cyan-400: #002445;
-	--color-cyan-300: #d9e1e8;
-	--color-cyan-200: #e8edf1;
-	--color-cyan-100: #f2f5f7;
+	--color-cyan-600: #003666d9;
+	--color-cyan-500: #00366699;
+	--color-cyan-400: #00366666;
+	--color-cyan-300: #00366626;
+	--color-cyan-200: #0036661a;
+	--color-cyan-100: #0036660d;
 	--color-cyan-main: #003666;
 
 	--color-blue-cyan: #001e39;
 
 	--color-blue-800: #00427d;
 	--color-blue-700: #004e93;
-	--color-blue-600: #1f6eb4;
-	--color-blue-500: #669ccc;
-	--color-blue-400: #99bddd;
-	--color-blue-300: #d9e6f2;
-	--color-blue-200: #e8f0f7;
-	--color-blue-100: #f2f7fb;
+	--color-blue-600: #005aaad9;
+	--color-blue-500: #005aaa99;
+	--color-blue-400: #005aaa66;
+	--color-blue-300: #005aaa26;
+	--color-blue-200: #005aaa1a;
+	--color-blue-100: #005aaa0d;
 	--color-blue-50: #f7fafc;
 	--color-blue-main: #005aaa;
 
 	--color-pink-800: #890f3c;
 	--color-pink-700: #d00852;
-	--color-pink-600: #ea4481;
-	--color-pink-500: #f180a9;
-	--color-pink-400: #f5aac6;
-	--color-pink-300: #fbdfea;
-	--color-pink-200: #fdecf2;
-	--color-pink-100: #fef4f8;
+	--color-pink-600: #e72b70d9;
+	--color-pink-500: #e72b7099;
+	--color-pink-400: #e72b7066;
+	--color-pink-300: #e72b7026;
+	--color-pink-200: #e72b701a;
+	--color-pink-100: #e72b700d;
 	--color-pink-main: #e72b70;
 }
 
