@@ -6,16 +6,16 @@
 		@apply text-white-main pb-4 sm:pb-6;
 	}
 	.cards-title h2 {
-		@apply text-2xl! sm:text-4xl! mb-4;
+		@apply mb-4;
 	}
 	.cards-title_switch {
 		@apply flex gap-2 p-1.5 bg-gray-600 rounded-3xl w-max max-w-full overflow-x-auto;
 	}
 	.cards-title_switch button.active {
-		@apply text-lg! sm:text-xl! bg-aqua-main! py-3 px-4.5 rounded-2xl! whitespace-nowrap text-gray-main!;
+		@apply bg-aqua-main! py-3 px-4.5 rounded-2xl! whitespace-nowrap text-gray-main!;
 	}
 	.cards-title_switch button {
-		@apply text-lg! sm:text-xl! py-3 px-4.5 rounded-2xl! whitespace-nowrap hover:bg-aqua-200 hover:text-gray-main;
+		@apply py-3 px-4.5 rounded-2xl! whitespace-nowrap hover:bg-aqua-200 hover:text-gray-main;
 	}
 	.cards-content_list {
 		@apply grid grid-cols-1 gap-3 list-none! m-0!;

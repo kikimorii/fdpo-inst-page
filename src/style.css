@@ -131,19 +131,27 @@
 	height: 8px;
 }
 
-.goodbye {
+/* .goodbye {
 	background-image: url(/public/assets/goodbye.png);
 	background-repeat: repeat;
 	background-position-x: center;
 	background-position-y: center;
 	background-repeat: no-repeat;
+} */
+
+.goodbye {
+	background-image: url(/public/assets/goodbyeFDPO.jpg);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-size: contain;
 }
 
-/* @import './tailwind_components/intro.css'; */
 @import './styles/components';
+/* @import './tailwind_components/intro.css'; */
 /* @import './tailwind_components/news.css'; */
 /* @import './tailwind_components/cards.css'; */
-@import './tailwind_components/projects.css';
-@import './tailwind_components/partners.css';
+/* @import './tailwind_components/projects.css'; */
+/* @import './tailwind_components/partners.css';
 @import './tailwind_components/about.css';
-@import './tailwind_components/goodbye.css';
+@import './tailwind_components/goodbye.css'; */

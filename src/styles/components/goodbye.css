@@ -1,0 +1,23 @@
+@layer components {
+	.goodbye {
+		@apply py-50;
+	}
+	.goodbye_wrapper {
+		@apply flex flex-col gap-9 items-center p-9;
+	}
+	.goodbye_wrapper h2 {
+		@apply text-center text-4xl! md:text-6xl!;
+	}
+	.goodbye_wrapper span {
+		@apply text-pink-main;
+	}
+	.goodbye_wrapper > div {
+		@apply flex gap-6 items-center flex-col sm:flex-row;
+	}
+	.goodbye_wrapper a {
+		@apply text-white-main! border-1 rounded-xl border-black-main bg-black-main py-3 px-6 hover:bg-black-500;
+	}
+	.goodbye_wrapper a.pink {
+		@apply text-white-main! border-1 rounded-xl border-salmon-main bg-salmon-main py-3 px-6 hover:bg-salmon-opacity-500;
+	}
+}

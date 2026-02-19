@@ -1,6 +1,6 @@
 @layer components {
 	.about {
-		@apply py-9 sm:py-20 text-cyan-main bg-blue-50;
+		@apply py-9 sm:py-20 bg-aqua-100;
 	}
 	.about h2 {
 		@apply text-center;
@@ -12,10 +12,10 @@
 		@apply list-none flex gap-4 md:gap-2 flex-col items-center m-0! p-0! md:flex-row justify-between;
 	}
 	.about_list li {
-		@apply text-center flex size-50 md:size-58 lg:size-75 xl:size-87.5 justify-center items-center flex-col bg-blue-100 rounded-full;
+		@apply text-center flex size-50 md:size-58 lg:size-75 xl:size-87.5 justify-center items-center flex-col bg-aqua-200 rounded-full;
 	}
-	.about_list h3 {
-		@apply text-4xl! mb-0!;
+	.about_list h2 {
+		@apply text-4xl lg:text-6xl! mb-0!;
 	}
 	.about_list p {
 		@apply mb-0!;
