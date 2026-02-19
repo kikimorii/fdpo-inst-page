@@ -606,7 +606,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 			const closeButton = document.createElement('button');
 			closeButton.className =
-				'absolute right-3 top-3 size-12 flex justify-center items-center bg-cyan-main rounded-full z-10 hover:bg-cyan-700 transition-colors';
+				'absolute right-4 top-4 size-10 flex justify-center items-center rounded-full z-10 hover:bg-cyan-700 transition-colors';
 			closeButton.innerHTML = '<i class="bi bi-x text-white text-3xl"></i>';
 			closeButton.setAttribute('aria-label', 'Закрыть');
 
@@ -694,22 +694,22 @@ document.addEventListener('DOMContentLoaded', () => {
 		}
 
 		// Обработчик скролла страницы с привязкой (snap)
-		function handlePageScroll() {
-			if (isScrolling) return; // Пропускаем, если уже идет программный скролл
+		// function handlePageScroll() {
+		// 	if (isScrolling) return; // Пропускаем, если уже идет программный скролл
 
-			if (scrollTimeout) clearTimeout(scrollTimeout);
+		// 	if (scrollTimeout) clearTimeout(scrollTimeout);
 
-			scrollTimeout = setTimeout(() => {
-				const nearestItem = getNearestSnapElement();
+		// 	scrollTimeout = setTimeout(() => {
+		// 		const nearestItem = getNearestSnapElement();
 
-				if (nearestItem) {
-					const button = nearestItem.querySelector('button');
-					if (button && button.dataset.projectId !== activeProjectId) {
-						switchProject(button.dataset.projectId, false, true, true);
-					}
-				}
-			}, 50);
-		}
+		// 		if (nearestItem) {
+		// 			const button = nearestItem.querySelector('button');
+		// 			if (button && button.dataset.projectId !== activeProjectId) {
+		// 				switchProject(button.dataset.projectId, false, true, true);
+		// 			}
+		// 		}
+		// 	}, 50);
+		// }
 
 		// Обработчик для инерционного скролла на мобильных
 		function handleTouchEvents() {
@@ -773,7 +773,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		});
 
 		// Обработчик скролла страницы
-		window.addEventListener('scroll', handlePageScroll);
+		// window.addEventListener('scroll', handlePageScroll);
 
 		// Инициализация обработчиков для мобильных
 		handleTouchEvents();
@@ -967,7 +967,7 @@ function processList(list, maxItems) {
 		showAllCard.className = 'cards-item';
 		showAllCard.style.display = 'block';
 		showAllCard.innerHTML = `
-            <a href="#" class="cards-item_link block text-white-main! bg-blue-cyan hover:bg-cyan-700 rounded-3xl p-6 h-full transition-colors duration-200 flex items-end">
+            <a href="#" class="cards-item_link flex items-end">
                 <h5 class="cards-item_title text-lg! sm:text-2xl! font-medium m-0!">Показать всё</h5>
             </a>
         `;
