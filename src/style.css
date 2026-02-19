@@ -1,6 +1,10 @@
 @import 'tailwindcss';
+@import './styles/base';
+@import './styles/fonts';
 
 @theme {
+	--font-roboto: 'Roboto', sans-serif;
+	--font-ibm-plex: 'IBM Plex Sans', sans-serif;
 	--color-black-700: #222222;
 	--color-black-600: #3d3d3d;
 	--color-black-500: #7a7a7a;
@@ -45,6 +49,28 @@
 	--color-pink-200: #fdecf2;
 	--color-pink-100: #fef4f8;
 	--color-pink-main: #e72b70;
+}
+
+.container {
+	max-width: 1290px;
+	margin: 0 auto;
+	padding: 0px 20px;
+}
+
+::-webkit-scrollbar-thumb {
+	border-radius: 10px;
+	-webkit-box-shadow: inset 4px 8px 4px 8px #0061ff;
+	margin-top: 10px;
+}
+
+::-webkit-scrollbar-track {
+	-webkit-box-shadow: inset 0 0 8px rgba(255, 255, 255, 0);
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
 }
 
 .goodbye {
