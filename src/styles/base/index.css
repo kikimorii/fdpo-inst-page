@@ -1,1 +1,9 @@
 @import './heading.css';
+
+button {
+	cursor: pointer;
+}
+
+main {
+	@apply font-ibm-plex text-gray-main;
+}
