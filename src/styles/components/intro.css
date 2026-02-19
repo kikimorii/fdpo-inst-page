@@ -19,10 +19,12 @@
 	.intro-nav__link {
 		@apply p-4 text-cyan-main! font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap px-5.25!;
 	}
-	.intro-nav__link.active {
+	/* .intro-nav__link.active {
 		@apply bg-blue-100;
+	} */
+	.intro-nav__link.active {
+		@apply bg-salmon-main text-white-main!;
 	}
-
 	.dropdown {
 		@apply relative;
 	}
