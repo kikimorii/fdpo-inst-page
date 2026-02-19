@@ -2,39 +2,37 @@
 	.news {
 		@apply pt-4 pb-4 sm:pt-9 sm:pb-18 relative z-1;
 	}
+
 	.news-header {
 		@apply flex justify-between items-center pb-6;
 	}
 	.news-header_title {
-		@apply text-cyan-main mb-0!;
+		@apply mb-0! text-black-main;
 	}
 	.news-header_buttons {
-		@apply bg-white-main flex p-1 m-1 rounded-xl gap-1;
+		@apply bg-white-500 flex p-1 m-1 rounded-xl gap-1;
 	}
 	.news-header_buttons button {
-		@apply px-3 py-2 sm:px-4 sm:py-3 rounded-2xl hover:bg-blue-100!;
-	}
-	.news-header_buttons i {
-		@apply text-blue-main;
+		@apply px-3 py-2 sm:px-4 sm:py-3 rounded-2xl hover:bg-salmon-main! hover:text-white-main;
 	}
 
 	.news-cards_list {
-		@apply list-none! p-0! m-0! flex gap-3 overflow-x-auto;
+		@apply list-none! p-0! m-0! flex gap-3 overflow-x-auto pb-4!;
 	}
 	.news-card_link {
-		@apply h-[335px] sm:h-[370px] w-[290px] sm:w-[400px] flex flex-col rounded-3xl bg-white hover:bg-blue-200 hover:text-blue-main! p-3 gap-1.5;
+		@apply h-[335px] sm:h-[370px] w-[290px] sm:w-[400px] flex flex-col rounded-3xl bg-white hover:opacity-80 p-3 gap-1.5;
 	}
 	.news-card_link img {
 		@apply max-h-[200px] w-[400px] rounded-2xl object-cover;
 	}
 	.news-card_text {
-		@apply flex flex-col sm:gap-1 text-cyan-main justify-between h-full;
+		@apply flex flex-col sm:gap-1 text-gray-main justify-between h-full;
 	}
 	.news-card_title {
 		@apply text-lg! sm:text-2xl! mb-0! line-clamp-2;
 	}
 	.news-card_description {
-		@apply text-sm sm:text-base line-clamp-2 mb-0!;
+		@apply text-sm sm:text-base line-clamp-2 mb-0! text-black-600;
 	}
 	.news-card_text small {
 		@apply text-black-400 text-end;

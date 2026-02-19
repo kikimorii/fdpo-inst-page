@@ -14,9 +14,6 @@
 	--color-black-100: #2222220d;
 	--color-black-main: #222222;
 
-	--color-white-main: #ffffff;
-	--color-white-400: #eff8ff;
-
 	--color-cyan-800: #00182e;
 	--color-cyan-700: #002b50;
 	--color-cyan-600: #003666d9;
@@ -79,6 +76,16 @@
 	--color-gray-200: #373d491a;
 	--color-gray-100: #373d490d;
 	--color-gray-main: #373d49;
+
+	--color-white-800: #ffffff;
+	--color-white-700: #ffffff;
+	--color-white-600: #ffffffd9;
+	--color-white-500: #ffffff99;
+	--color-white-400: #ffffff66;
+	--color-white-300: #ffffff26;
+	--color-white-200: #ffffff1a;
+	--color-white-100: #ffffff0d;
+	--color-white-main: #ffffff;
 }
 
 .container {
