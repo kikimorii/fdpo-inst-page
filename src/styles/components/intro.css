@@ -1,6 +1,6 @@
 @layer components {
 	.intro {
-		@apply pt-24 pb-8 sm:pb-12 relative z-[-1];
+		@apply pt-24 pb-8 sm:pb-12;
 	}
 
 	.intro-container {

@@ -113,7 +113,7 @@
 
 /* @import './tailwind_components/intro.css'; */
 @import './styles/components';
-@import './tailwind_components/news.css';
+/* @import './tailwind_components/news.css'; */
 @import './tailwind_components/cards.css';
 @import './tailwind_components/projects.css';
 @import './tailwind_components/partners.css';

@@ -1,6 +1,6 @@
 @layer components {
 	.news {
-		@apply pt-4 pb-4 sm:pt-9 sm:pb-18;
+		@apply pt-4 pb-4 sm:pt-9 sm:pb-18 relative z-1;
 	}
 	.news-header {
 		@apply flex justify-between items-center pb-6;
