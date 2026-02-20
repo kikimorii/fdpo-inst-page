@@ -1,9 +1,15 @@
 @import './heading.css';
 
-button {
-	cursor: pointer;
-}
+@layer base {
+	button {
+		cursor: pointer;
+	}
 
-main {
-	@apply font-ibm-plex text-gray-main;
+	main {
+		@apply font-ibm-plex text-gray-main;
+	}
+
+	a {
+		@apply text-salmon-main hover:text-salmon-600;
+	}
 }

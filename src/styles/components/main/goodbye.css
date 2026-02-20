@@ -21,3 +21,19 @@
 		@apply text-white-main! border-1 rounded-xl border-salmon-main bg-salmon-main py-3 px-6 hover:bg-salmon-opacity-500;
 	}
 }
+
+/* .goodbye {
+	background-image: url(/public/assets/goodbye.png);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-repeat: no-repeat;
+} */
+
+.goodbye {
+	background-image: url(/public/assets/goodbyeFDPO.jpg);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-size: contain;
+}
