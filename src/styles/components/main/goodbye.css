@@ -3,7 +3,7 @@
 		@apply py-50;
 	}
 	.goodbye_wrapper {
-		@apply flex flex-col gap-9 items-center p-9;
+		@apply flex flex-col gap-9 items-center p-9 rounded-xl;
 	}
 	.goodbye_wrapper h2 {
 		@apply text-center text-4xl! md:text-6xl!;

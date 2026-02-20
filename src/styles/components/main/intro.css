@@ -8,10 +8,10 @@
 	}
 
 	.intro_logo {
-		@apply absolute before:text-[30em] z-0 top-[-10rem] left-[-10rem];
+		@apply absolute z-0 top-[-4rem] left-[-4rem] aspect-auto w-80;
 	}
 	.intro-text {
-		@apply text-center relative pb-12;
+		@apply text-center relative p-4 mb-12 bg-gray-opacity-500 rounded-xl lg:bg-inherit;
 	}
 	.intro-nav {
 		@apply w-max gap-2 p-2 bg-white-main relative rounded-2xl flex items-center list-none! mx-auto! max-w-full overflow-y-hidden overflow-x-auto;
