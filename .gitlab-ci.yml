@@ -8,8 +8,9 @@ create-pages:
     - npm i
   script:
     - npm run build
-      mkdir -p public 
-    - xcopy /E /I dist\* public\
+    - if not exist public mkdir public
+    - xcopy /E /I /Y dist\* public\
+    - dir public
   artifacts:
     paths:
       - public/  # Сохраняем как артефакт для отладки
