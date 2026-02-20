@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
-	base: 'https://pages.gl.guap.ru/user46953/fdpo-inst-page/',
+	base: 'fdpo-inst-page/',
 	plugins: [tailwindcss()],
 	build: {
 		rollupOptions: {
