@@ -1,18 +1,15 @@
-# Удалите строку image: node:lts
 create-pages:
   pages:
-    publish: public
+    publish: dist
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
   before_script:
     - npm i
   script:
     - npm run build
-    - if not exist public mkdir public
-    - xcopy /E /I /Y dist\* public\
-    - dir public
+    - dir dist
   artifacts:
     paths:
-      - public/  # Сохраняем как артефакт для отладки
+      - dist/  # Сохраняем как артефакт для отладки
   tags:
     - windows 
