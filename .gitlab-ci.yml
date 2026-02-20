@@ -1,0 +1,12 @@
+pages:
+ image: node:lts # Используем Node.js
+ stage: deploy
+ script:
+  - npm install
+  - npm run build
+  - mv dist public # GitLab Pages ищет папку public
+ artifacts:
+  paths:
+   - public # Сохраняем результат
+ only:
+  - main # Или master, зависит от вашей ветки
