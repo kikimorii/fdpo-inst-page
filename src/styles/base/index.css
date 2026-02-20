@@ -1,4 +1,5 @@
 @import './heading.css';
+@import './content.css';
 
 @layer base {
 	button {
