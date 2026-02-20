@@ -4,12 +4,19 @@ create-pages:
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
   before_script:
-    - npm i
+    # Проверка окружения
+    - node --version
+    - npm --version
+    - npm ci
   script:
     - npm run build
-    - dir dist
+    # Linux команда для просмотра содержимого
+    - ls -la dist/
   artifacts:
     paths:
-      - dist/  # Сохраняем как артефакт для отладки
+      - dist/
+    expire_in: 1 week
   tags:
-    - windows 
+    - test
+    - guap
+    - stud
