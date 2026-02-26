@@ -1,9 +1,12 @@
 @layer base {
 	.content {
-		@apply relative z-1 py-9;
+		@apply relative z-1 py-9 sm:py-18;
 	}
 	.content h2 {
-		@apply pb-7;
+		@apply pb-4 sm:pb-7;
+	}
+	.content h2:not(:first-child) {
+		@apply pt-4;
 	}
 	.content p {
 		@apply pb-2;
