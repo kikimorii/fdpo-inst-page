@@ -21,7 +21,7 @@
 		@apply underline;
 	}
 	.content .link-button {
-		@apply flex items-center py-1.5 px-4 border border-salmon-main rounded-xl hover:bg-salmon-opacity-200 no-underline;
+		@apply flex items-center py-1.5 px-4 border border-salmon-main rounded-xl hover:bg-salmon-opacity-100 no-underline;
 	}
 	.content .link-button i {
 		@apply text-3xl ml-4;
