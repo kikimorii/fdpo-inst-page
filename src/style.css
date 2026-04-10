@@ -131,4 +131,12 @@
 	height: 8px;
 }
 
+.fdpo-button {
+	@apply flex items-center py-1.5 px-4 border border-salmon-main rounded-xl hover:bg-salmon-opacity-600! text-white-main;
+
+	&.filled {
+		@apply bg-salmon-main;
+	}
+}
+
 @import './styles/components';
