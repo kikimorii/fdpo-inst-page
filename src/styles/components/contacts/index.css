@@ -16,15 +16,18 @@
 	}
 	.contact__name figure {
 		@apply mb-2;
+
+		& img {
+			@apply size-52 object-cover;
+		}
 	}
 	.contact__name {
 		@apply flex flex-col items-center text-center pb-2;
 	}
 	.contact {
-		@apply flex flex-col items-center text-center max-w-fit;
+		@apply flex flex-col items-center text-center max-w-[250px] sm:max-w-[300px] md:max-w-[350px];
 	}
 	.contacts__container {
-		/* @apply flex flex-wrap justify-between gap-5; */
-		@apply grid sm:grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-7 justify-items-center;
+		@apply flex flex-wrap justify-center gap-15;
 	}
 }
