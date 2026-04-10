@@ -967,23 +967,23 @@ function processList(list, maxItems) {
 		showAllCard.className = 'cards-item';
 		showAllCard.style.display = 'block';
 		showAllCard.innerHTML = `
-            <a href="#" class="cards-item_link flex items-end">
-                <h5 class="cards-item_title text-lg! sm:text-2xl! font-medium m-0!">Показать всё</h5>
+            <a href="#" class="cards-item_link flex flex-col-reverse">
+                <h4 class="cards-item_title text-lg! sm:text-2xl! font-medium m-0!">Показать всё</h4>
             </a>
         `;
 
 		showAllCard.querySelector('a').addEventListener('click', function (e) {
 			e.preventDefault();
-			const h5 = this.querySelector('h5');
+			const h4 = this.querySelector('h4');
 
-			if (h5.textContent === 'Показать всё') {
+			if (h4.textContent === 'Показать всё') {
 				allCards.forEach((card) => (card.style.display = 'block'));
-				h5.textContent = 'Скрыть';
+				h4.textContent = 'Скрыть';
 			} else {
 				allCards.forEach((card, index) => {
 					card.style.display = index < maxItems ? 'block' : 'none';
 				});
-				h5.textContent = 'Показать всё';
+				h4.textContent = 'Показать всё';
 			}
 		});
 

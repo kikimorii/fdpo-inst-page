@@ -44,4 +44,41 @@
 	.cards-item p {
 		@apply text-white-400 text-base! sm:text-lg! mt-auto mb-0! pb-0!;
 	}
+
+	.cards-item {
+		& > a {
+			@apply flex flex-col justify-between;
+		}
+		& h5 {
+			@apply md:line-clamp-3 mb-5! md:min-h-[85px];
+		}
+
+		&.instrument {
+			& a {
+				@apply bg-salmon-main text-white-main hover:bg-salmon-400;
+			}
+
+			& p {
+				@apply text-white-500;
+			}
+		}
+		&.lifelong {
+			& a {
+				@apply bg-aqua-main text-gray-main! hover:bg-aqua-200;
+			}
+
+			& p {
+				@apply text-gray-500;
+			}
+		}
+		&.bussiness {
+			& a {
+				@apply bg-white-main text-gray-main! hover:bg-white-600;
+			}
+
+			& p {
+				@apply text-gray-500;
+			}
+		}
+	}
 }
