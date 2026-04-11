@@ -10,8 +10,6 @@ create-pages:
   - npm ci
  script:
   - npm run build
-  # Linux команда для просмотра содержимого
-  - ls -la dist/
  artifacts:
   paths:
    - dist/
