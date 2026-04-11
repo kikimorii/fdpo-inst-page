@@ -1,22 +1,20 @@
 create-pages:
-  pages:
-    publish: dist
-  rules:
-    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
-  before_script:
-    # Проверка окружения
-    - node --version
-    - npm --version
-    - npm ci
-  script:
-    - npm run build
-    # Linux команда для просмотра содержимого
-    - ls -la dist/
-  artifacts:
-    paths:
-      - dist/
-    expire_in: 1 week
-  tags:
-    - test
-    - guap
-    - stud
+ pages:
+  publish: dist
+ rules:
+  - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+ before_script:
+  # Проверка окружения
+  - node --version
+  - npm --version
+  - npm ci
+ script:
+  - npm run build
+  # Linux команда для просмотра содержимого
+  - ls -la dist/
+ artifacts:
+  paths:
+   - dist/
+  expire_in: 1 week
+ tags:
+  - windows
