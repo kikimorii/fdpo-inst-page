@@ -1,0 +1,17 @@
+@layer components {
+	.accordion {
+		@apply bg-white rounded-xl overflow-hidden;
+
+		& button {
+			@apply w-full flex items-center justify-between p-4 text-left font-medium;
+		}
+	}
+
+	.accordion__content {
+		@apply max-h-0 overflow-hidden transition-all duration-300 px-4 text-gray-600;
+
+		& > *:last-child {
+			@apply pb-5;
+		}
+	}
+}
