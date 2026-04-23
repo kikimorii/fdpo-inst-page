@@ -12,7 +12,7 @@ export default defineConfig({
 				contacts: resolve(__dirname, 'contacts.html'),
 				courses: resolve(__dirname, 'courses.html'),
 				corp: resolve(__dirname, 'corp.html'),
-				program: resolve(__dirname, 'program.html'),
+				program: resolve(__dirname, 'program1.html'),
 			},
 		},
 	},

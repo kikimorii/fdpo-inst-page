@@ -2,9 +2,10 @@
 <html lang="ru">
 	<head>
 		<meta charset="UTF-8" />
-		<link rel="icon" type="image/svg+xml" href="/vite.svg" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>
+			Использование технологий искусственного интеллекта в работе
+			профессорско-преподавательского состава высшей школы - Программы -
 			Факультет дополнительного профессионального образования - ГУАП
 		</title>
 	</head>
@@ -12,7 +13,7 @@
 		<main>
 			<div class="intro pt-21 bg-gray-main">
 				<div class="intro-container container">
-					<img src="./public/assets/fdpo logo.svg" alt="" class="intro_logo" />
+					<img src="/assets/fdpo logo.svg" alt="" class="intro_logo" />
 					<div class="intro-text bg-gray-opacity-500 lg:bg-inherit">
 						<h1 class="text-white-main md:text-4xl">
 							Использование технологий <br class="hidden md:block" />
@@ -33,7 +34,11 @@
 							</a>
 						</li>
 						<li class="intro-nav__item">
-							<a target="_self" href="./courses.html" class="intro-nav__link">
+							<a
+								target="_self"
+								href="./courses.html"
+								class="intro-nav__link active"
+							>
 								Программы
 							</a>
 						</li>
@@ -83,7 +88,7 @@
 					</div>
 				</div>
 			</div>
-			<div class="bg-gray-100 pt-9 pb-18">
+			<div class="accordion__list bg-gray-100 pt-9 pb-18">
 				<div class="container">
 					<h2 class="pb-5">Программа обучения</h2>
 					<p class="pb-5">
@@ -98,6 +103,23 @@
 						специалистами и выстраивать стратегическое развитие в условиях
 						цифровой трансформации.
 					</p>
+
+					<div class="content bg-inherit! p-0 pb-5 flex gap-5 flex-wrap">
+						<a
+							href="https://docs.guap.ru/sveden/struct/pols/fdpo.pdf"
+							target="_blank"
+							class="link-button"
+						>
+							Договор-оферты
+						</a>
+						<a
+							href="https://guap.ru/sveden/paid_edu"
+							target="_blank"
+							class="link-button"
+						>
+							Политика обработки персональных данных
+						</a>
+					</div>
 
 					<div class="space-y-4">
 						<!-- Аккордион -->
@@ -255,8 +277,9 @@
 								<div>
 									<h3 class="steps__title">Старт</h3>
 									<p class="steps__text">
-										Согласование программы обучения, составление расписания,
-										заключение договора, оплата счета.
+										Вы регистрируетесь на участие и мы высылаем Вам информацию
+										об обучении. Для зачисления на курс необходимо предоставить
+										документы (паспорт, СНИЛС), а также заполнить заявление.
 									</p>
 								</div>
 							</div>
@@ -266,10 +289,11 @@
 									<div class="steps__number">2</div>
 								</div>
 								<div>
-									<h3 class="steps__title">Обучение</h3>
+									<h3 class="steps__title">Самостоятельное обучение</h3>
 									<p class="steps__text">
-										Участники занимаются очно или изучают материалы
-										самостоятельно на платформе LMS, посещают вебинары.
+										Вы изучаете материал самостоятельно на платформе LMS.
+										Материалы представлены в виде лекций: изучайте их где и
+										когда вам удобно!
 									</p>
 								</div>
 							</div>
@@ -281,8 +305,9 @@
 								<div>
 									<h3 class="steps__title">Контроль знаний</h3>
 									<p class="steps__text">
-										По итогам обучения проводится тестирование. Возможна
-										организацияпроектной работы с последующей защитой.
+										По итогам обучения необходимо пройти тестирование.
+										Тестирование необходимо для подтверждения освоения программы
+										и выдачи удостоверения.
 									</p>
 								</div>
 							</div>
@@ -292,11 +317,10 @@
 									<div class="steps__number">4</div>
 								</div>
 								<div>
-									<h3 class="steps__title">Получение документа</h3>
+									<h3 class="steps__title">Получение удостоверения</h3>
 									<p class="steps__text">
-										Участники получают удостоверение о повышении квалификации
-										илисертификат (в зависимости от типа и трудоемкости
-										программы)
+										Для получения удостоверения необходимо наличие среднего
+										профессионального или высшего образования.
 									</p>
 								</div>
 							</div>
@@ -389,26 +413,6 @@
 							Отправить заявку
 						</button>
 					</form>
-				</div>
-				<div class="content">
-					<div class="container">
-						<div class="flex gap-5 flex-wrap">
-							<a
-								href="https://docs.guap.ru/sveden/struct/pols/fdpo.pdf"
-								target="_blank"
-								class="link-button"
-							>
-								Договор-оферты
-							</a>
-							<a
-								href="https://guap.ru/sveden/paid_edu"
-								target="_blank"
-								class="link-button"
-							>
-								Политика обработки персональных данных
-							</a>
-						</div>
-					</div>
 				</div>
 			</div>
 		</main>
