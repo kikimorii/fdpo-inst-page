@@ -1,607 +1,628 @@
 <!doctype html>
 <html lang="ru">
-<head>
-	<meta charset="UTF-8" />
-	<link rel="icon" type="image/svg+xml" href="/vite.svg" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>Факультет дополнительного профессионального образования - ГУАП</title>
-</head>
-<body>
-<main>
-	<div class="intro bg-gray-main pt-21">
-		<div class="intro-container container">
-			<img src="./public/assets/fdpo logo.svg" alt="" class="intro_logo" />
-			<div class="intro-text bg-gray-opacity-500 lg:bg-inherit">
-				<h1 class="text-white-main">
-					Факультет дополнительного <br class="hidden sm:block" />
-					профессионального образования
-				</h1>
-			</div>
-			<ul class="intro-nav">
-				<li class="intro-nav__item">
-					<a target="_self" href="./index.html" class="intro-nav__link">
-						<i class="bi bi-house-fill"></i>
-					</a>
-				</li>
-				<li class="intro-nav__item">
-					<a target="_self" href="./corp.html" class="intro-nav__link">
-						Бизнесу
-					</a>
-				</li>
-				<li class="intro-nav__item">
-					<a target="_self" href="./courses.html" class="intro-nav__link active">
-						Программы
-					</a>
-				</li>
-				<li class="intro-nav__item">
-					<a target="_self" href="./docs.html" class="intro-nav__link">
-						Документы
-					</a>
-				</li>
-				<li class="intro-nav__item">
-					<a target="_self" href="./contacts.html" class="intro-nav__link">
-						Контакты
-					</a>
-				</li>
-			</ul>
-		</div>
-	</div>
-	<div class="content">
-		<div class="container">
-			<h2>Курсы повышения квалификации</h2>
-			<p class="pb-5">
-				Выберите программу курса повышения квалификации, соответствующую вашим
-				профессиональным целям и интересам!
-			</p>
-			<p class="pb-5">
-				В ФДПО ГУАП представлен широкий спектр образовательных направлений — от
-				управления проектами и IT-технологий до HR-менеджмента и права.
-			</p>
-			<p>
-				Обучение проходит в очно-заочной форме с применением дистанционных
-				образовательных технологий, позволяя гибко планировать образовательный
-				процесс даже при плотном рабочем или учебном графике.
-			</p>
-		</div>
-	</div>
-	<div class="cards bg-gray-main" data-max-items="5">
-		<div class="container">
-			<div class="cards-title">
-				<h2>Направления подготовки</h2>
-				<div class="cards-title_switch">
-					<button class="active" data-target="0">Все</button>
-					<button data-target="1">БАС</button>
-					<button data-target="2">IT-технологии</button>
-					<button data-target="3">Административная деятельность</button>
-					<button data-target="4">Образование и наука</button>
-					<button data-target="5">Менеджмент</button>
-					<button data-target="6">Другое</button>
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/svg+xml" href="/vite.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>
+			Факультет дополнительного профессионального образования - ГУАП
+		</title>
+	</head>
+	<body>
+		<main>
+			<div class="intro bg-gray-main pt-21">
+				<div class="intro-container container">
+					<img src="./public/assets/fdpo logo.svg" alt="" class="intro_logo" />
+					<div class="intro-text bg-gray-opacity-500 lg:bg-inherit">
+						<h1 class="text-white-main">
+							Факультет дополнительного <br class="hidden sm:block" />
+							профессионального образования
+						</h1>
+					</div>
+					<ul class="intro-nav">
+						<li class="intro-nav__item">
+							<a target="_self" href="./index.html" class="intro-nav__link">
+								<i class="bi bi-house-fill"></i>
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./corp.html" class="intro-nav__link">
+								Бизнесу
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a
+								target="_self"
+								href="./courses.html"
+								class="intro-nav__link active"
+							>
+								Программы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./docs.html" class="intro-nav__link">
+								Документы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./contacts.html" class="intro-nav__link">
+								Контакты
+							</a>
+						</li>
+					</ul>
 				</div>
 			</div>
-
-			<div class="cards-content">
-				<!-- До 640px 2 колонки, после 1 -->
-				<ul class="cards-content_list sm" data-list-index="0">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>
-								Использование технологий искусственного интеллекта в работе
-								профессорско-преподавательского состава высшей школы
-							</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>7 500 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Основы современной цифровой грамотности</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>900 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>Основы профилактики коррупции</h5>
-							<div>
-								<p>Онлайн, 18 акад. час.</p>
-								<p>6 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item bussiness">
-						<a href="./program.html">
-							<h5>
-								Эффективная работа с персоналом: классические методики и современные
-								технологии управления
-							</h5>
-							<div>
-								<p>Онлайн, 20 акад. час.</p>
-								<p>8 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Эксплуатация беспилотных авиационных систем. Продвинутый уровень
-							</h5>
-							<div>
-								<p>Очно в СПб. 72 акад. час.</p>
-								<p>200 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Разработка и применение цифровых двойников производства беспилотных
-								авиационных систем
-							</h5>
-							<div>
-								<p>Онлайн. 72 акад. час.</p>
-								<p>66 260 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Основы сквозного проектирования беспилотных авиационных систем с
-								применением симуляционных технологий
-							</h5>
-							<div>
-								<p>Онлайн. 72 акад. час.</p>
-								<p>66 260 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Технология Спейсваэр (spacewire) и ее применение в бортовых системах
-							</h5>
-							<div>
-								<p>Очно в СПб. 16 акад. час.</p>
-								<p>60 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Введение в искусственный интеллект</h5>
-							<div>
-								<p>Онлайн, 36 часов</p>
-								<p>10 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>Основы профилактики коррупции в образовательной организации</h5>
-							<div>
-								<p>Онлайн, 20 акад. час.</p>
-								<p>6 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>Предупреждение коррупции в организации</h5>
-							<div>
-								<p>Онлайн, 54 акад. час.</p>
-								<p>15 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>Методы машинного обучения для анализа данных</h5>
-							<div>
-								<p>Онлайн, 32 часа</p>
-								<p>15 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Нейросети на практике: курс по глубокому обучению (Deep Learning)
-							</h5>
-							<div>
-								<p>Онлайн, 32 часа</p>
-								<p>15 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>Основы аналитики данных в Пандас (Pandas)</h5>
-							<div>
-								<p>Онлайн, 72 акад. час.</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>
-								Основы профессиональной деятельности педагога среднего
-								профессионального образования
-							</h5>
-							<div>
-								<p>Онлайн, 16 акад. час.</p>
-								<p>5 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>ТехноРеСтарт</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Умное качество</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item bussiness">
-						<a href="./program.html">
-							<h5>Инновационный менеджмент: управление проектами</h5>
-							<div>
-								<p>Онлайн, 34 акад. час.</p>
-								<p>25 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Интеллектуальная собственность: управление правами, использование и
-								правовая охрана
-							</h5>
-							<div>
-								<p>Онлайн, 32 акад. час.</p>
-								<p>8 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Гражданская оборона и единая государственная система предупреждения и
-								ликвидации чрезвычайных ситуаций (по категориям)
-							</h5>
-							<div>
-								<p>Онлайн, 36 акад. час.</p>
-								<p>9 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="1">
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Эксплуатация беспилотных авиационных систем. Продвинутый уровень
-							</h5>
-							<div>
-								<p>Очно в СПб. 72 акад. час.</p>
-								<p>200 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Разработка и применение цифровых двойников производства беспилотных
-								авиационных систем
-							</h5>
-							<div>
-								<p>Онлайн. 72 акад. час.</p>
-								<p>66 260 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Основы сквозного проектирования беспилотных авиационных систем с
-								применением симуляционных технологий
-							</h5>
-							<div>
-								<p>Онлайн. 72 акад. час.</p>
-								<p>66 260 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Технология Спейсваэр (spacewire) и ее применение в бортовых системах
-							</h5>
-							<div>
-								<p>Очно в СПб. 16 акад. час.</p>
-								<p>60 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="2">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>
-								Использование технологий искусственного интеллекта в работе
-								профессорско-преподавательского состава высшей школы
-							</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>7 500 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>
-								Технология Спейсваэр (spacewire) и ее применение в бортовых системах
-							</h5>
-							<div>
-								<p>Очно в СПб. 16 акад. час.</p>
-								<p>60 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Введение в искусственный интеллект</h5>
-							<div>
-								<p>Онлайн, 36 часов</p>
-								<p>10 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>Методы машинного обучения для анализа данных</h5>
-							<div>
-								<p>Онлайн, 32 часа</p>
-								<p>15 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Нейросети на практике: курс по глубокому обучению (Deep Learning)
-							</h5>
-							<div>
-								<p>Онлайн, 32 часа</p>
-								<p>15 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>Основы аналитики данных в Пандас (Pandas)</h5>
-							<div>
-								<p>Онлайн, 72 акад. час.</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="3">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Основы современной цифровой грамотности</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>900 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Гражданская оборона и единая государственная система предупреждения и
-								ликвидации чрезвычайных ситуаций (по категориям)
-							</h5>
-							<div>
-								<p>Онлайн, 36 акад. час.</p>
-								<p>9 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="4">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Основы современной цифровой грамотности</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>900 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>Основы профилактики коррупции</h5>
-							<div>
-								<p>Онлайн, 18 акад. час.</p>
-								<p>6 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item instrument">
-						<a href="./program.html">
-							<h5>Основы профилактики коррупции в образовательной организации</h5>
-							<div>
-								<p>Онлайн, 20 акад. час.</p>
-								<p>6 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>
-								Основы профессиональной деятельности педагога среднего
-								профессионального образования
-							</h5>
-							<div>
-								<p>Онлайн, 16 акад. час.</p>
-								<p>5 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>ТехноРеСтарт</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Умное качество</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="5">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Основы современной цифровой грамотности</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>900 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item bussiness">
-						<a href="./program.html">
-							<h5>
-								Эффективная работа с персоналом: классические методики и современные
-								технологии управления
-							</h5>
-							<div>
-								<p>Онлайн, 20 акад. час.</p>
-								<p>8 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Умное качество</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item bussiness">
-						<a href="./program.html">
-							<h5>Инновационный менеджмент: управление проектами</h5>
-							<div>
-								<p>Онлайн, 34 акад. час.</p>
-								<p>25 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Интеллектуальная собственность: управление правами, использование и
-								правовая охрана
-							</h5>
-							<div>
-								<p>Онлайн, 32 акад. час.</p>
-								<p>8 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
-				<ul class="cards-content_list sm" data-list-index="6">
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Основы современной цифровой грамотности</h5>
-							<div>
-								<p>Онлайн, 16 часов</p>
-								<p>900 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>Основы аналитики данных в Пандас (Pandas)</h5>
-							<div>
-								<p>Онлайн, 72 акад. час.</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>ТехноРеСтарт</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item lifelong">
-						<a href="./program.html">
-							<h5>Умное качество</h5>
-							<div>
-								<p>Онлайн/Очно</p>
-								<p>30 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Интеллектуальная собственность: управление правами, использование и
-								правовая охрана
-							</h5>
-							<div>
-								<p>Онлайн, 32 акад. час.</p>
-								<p>8 000 р.</p>
-							</div>
-						</a>
-					</li>
-					<li class="cards-item">
-						<a href="./program.html">
-							<h5>
-								Гражданская оборона и единая государственная система предупреждения и
-								ликвидации чрезвычайных ситуаций (по категориям)
-							</h5>
-							<div>
-								<p>Онлайн, 36 акад. час.</p>
-								<p>9 000 р.</p>
-							</div>
-						</a>
-					</li>
-				</ul>
+			<div class="content">
+				<div class="container">
+					<h2>Курсы повышения квалификации</h2>
+					<p class="pb-5">
+						Выберите программу курса повышения квалификации, соответствующую
+						вашим профессиональным целям и интересам!
+					</p>
+					<p class="pb-5">
+						В ФДПО ГУАП представлен широкий спектр образовательных направлений —
+						от управления проектами и IT-технологий до HR-менеджмента и права.
+					</p>
+					<p>
+						Обучение проходит в очно-заочной форме с применением дистанционных
+						образовательных технологий, позволяя гибко планировать
+						образовательный процесс даже при плотном рабочем или учебном
+						графике.
+					</p>
+				</div>
 			</div>
-		</div>
-	</div>
-</main>
-<script type="module" src="/src/main.js"></script>
-</body>
+			<div class="cards bg-gray-main" data-max-items="5">
+				<div class="container">
+					<div class="cards-title">
+						<h2>Направления подготовки</h2>
+						<div class="cards-title_switch">
+							<button class="active" data-target="0">Все</button>
+							<button data-target="1">БАС</button>
+							<button data-target="2">IT-технологии</button>
+							<button data-target="3">Административная деятельность</button>
+							<button data-target="4">Образование и наука</button>
+							<button data-target="5">Менеджмент</button>
+							<button data-target="6">Другое</button>
+						</div>
+					</div>
+
+					<div class="cards-content">
+						<!-- До 640px 2 колонки, после 1 -->
+						<ul class="cards-content_list sm" data-list-index="0">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>
+										Использование технологий искусственного интеллекта в работе
+										профессорско-преподавательского состава высшей школы
+									</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>7 500 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Основы современной цифровой грамотности</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>900 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>Основы профилактики коррупции</h5>
+									<div>
+										<p>Онлайн, 18 акад. час.</p>
+										<p>6 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item bussiness">
+								<a href="./program.html">
+									<h5>
+										Эффективная работа с персоналом: классические методики и
+										современные технологии управления
+									</h5>
+									<div>
+										<p>Онлайн, 20 акад. час.</p>
+										<p>8 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Эксплуатация беспилотных авиационных систем. Продвинутый
+										уровень
+									</h5>
+									<div>
+										<p>Очно в СПб. 72 акад. час.</p>
+										<p>200 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Разработка и применение цифровых двойников производства
+										беспилотных авиационных систем
+									</h5>
+									<div>
+										<p>Онлайн. 72 акад. час.</p>
+										<p>66 260 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Основы сквозного проектирования беспилотных авиационных
+										систем с применением симуляционных технологий
+									</h5>
+									<div>
+										<p>Онлайн. 72 акад. час.</p>
+										<p>66 260 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Технология Спейсваэр (spacewire) и ее применение в бортовых
+										системах
+									</h5>
+									<div>
+										<p>Очно в СПб. 16 акад. час.</p>
+										<p>60 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Введение в искусственный интеллект</h5>
+									<div>
+										<p>Онлайн, 36 часов</p>
+										<p>10 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Основы профилактики коррупции в образовательной организации
+									</h5>
+									<div>
+										<p>Онлайн, 20 акад. час.</p>
+										<p>6 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>Предупреждение коррупции в организации</h5>
+									<div>
+										<p>Онлайн, 54 акад. час.</p>
+										<p>15 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>Методы машинного обучения для анализа данных</h5>
+									<div>
+										<p>Онлайн, 32 часа</p>
+										<p>15 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Нейросети на практике: курс по глубокому обучению (Deep
+										Learning)
+									</h5>
+									<div>
+										<p>Онлайн, 32 часа</p>
+										<p>15 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>Основы аналитики данных в Пандас (Pandas)</h5>
+									<div>
+										<p>Онлайн, 72 акад. час.</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>
+										Основы профессиональной деятельности педагога среднего
+										профессионального образования
+									</h5>
+									<div>
+										<p>Онлайн, 16 акад. час.</p>
+										<p>5 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>ТехноРеСтарт</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Умное качество</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item bussiness">
+								<a href="./program.html">
+									<h5>Инновационный менеджмент: управление проектами</h5>
+									<div>
+										<p>Онлайн, 34 акад. час.</p>
+										<p>25 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Интеллектуальная собственность: управление правами,
+										использование и правовая охрана
+									</h5>
+									<div>
+										<p>Онлайн, 32 акад. час.</p>
+										<p>8 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Гражданская оборона и единая государственная система
+										предупреждения и ликвидации чрезвычайных ситуаций (по
+										категориям)
+									</h5>
+									<div>
+										<p>Онлайн, 36 акад. час.</p>
+										<p>9 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="1">
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Эксплуатация беспилотных авиационных систем. Продвинутый
+										уровень
+									</h5>
+									<div>
+										<p>Очно в СПб. 72 акад. час.</p>
+										<p>200 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Разработка и применение цифровых двойников производства
+										беспилотных авиационных систем
+									</h5>
+									<div>
+										<p>Онлайн. 72 акад. час.</p>
+										<p>66 260 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Основы сквозного проектирования беспилотных авиационных
+										систем с применением симуляционных технологий
+									</h5>
+									<div>
+										<p>Онлайн. 72 акад. час.</p>
+										<p>66 260 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Технология Спейсваэр (spacewire) и ее применение в бортовых
+										системах
+									</h5>
+									<div>
+										<p>Очно в СПб. 16 акад. час.</p>
+										<p>60 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="2">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>
+										Использование технологий искусственного интеллекта в работе
+										профессорско-преподавательского состава высшей школы
+									</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>7 500 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Технология Спейсваэр (spacewire) и ее применение в бортовых
+										системах
+									</h5>
+									<div>
+										<p>Очно в СПб. 16 акад. час.</p>
+										<p>60 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Введение в искусственный интеллект</h5>
+									<div>
+										<p>Онлайн, 36 часов</p>
+										<p>10 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>Методы машинного обучения для анализа данных</h5>
+									<div>
+										<p>Онлайн, 32 часа</p>
+										<p>15 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Нейросети на практике: курс по глубокому обучению (Deep
+										Learning)
+									</h5>
+									<div>
+										<p>Онлайн, 32 часа</p>
+										<p>15 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>Основы аналитики данных в Пандас (Pandas)</h5>
+									<div>
+										<p>Онлайн, 72 акад. час.</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="3">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Основы современной цифровой грамотности</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>900 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Гражданская оборона и единая государственная система
+										предупреждения и ликвидации чрезвычайных ситуаций (по
+										категориям)
+									</h5>
+									<div>
+										<p>Онлайн, 36 акад. час.</p>
+										<p>9 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="4">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Основы современной цифровой грамотности</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>900 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>Основы профилактики коррупции</h5>
+									<div>
+										<p>Онлайн, 18 акад. час.</p>
+										<p>6 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item instrument">
+								<a href="./program.html">
+									<h5>
+										Основы профилактики коррупции в образовательной организации
+									</h5>
+									<div>
+										<p>Онлайн, 20 акад. час.</p>
+										<p>6 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>
+										Основы профессиональной деятельности педагога среднего
+										профессионального образования
+									</h5>
+									<div>
+										<p>Онлайн, 16 акад. час.</p>
+										<p>5 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>ТехноРеСтарт</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Умное качество</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="5">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Основы современной цифровой грамотности</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>900 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item bussiness">
+								<a href="./program.html">
+									<h5>
+										Эффективная работа с персоналом: классические методики и
+										современные технологии управления
+									</h5>
+									<div>
+										<p>Онлайн, 20 акад. час.</p>
+										<p>8 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Умное качество</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item bussiness">
+								<a href="./program.html">
+									<h5>Инновационный менеджмент: управление проектами</h5>
+									<div>
+										<p>Онлайн, 34 акад. час.</p>
+										<p>25 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Интеллектуальная собственность: управление правами,
+										использование и правовая охрана
+									</h5>
+									<div>
+										<p>Онлайн, 32 акад. час.</p>
+										<p>8 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="cards-content_list sm" data-list-index="6">
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Основы современной цифровой грамотности</h5>
+									<div>
+										<p>Онлайн, 16 часов</p>
+										<p>900 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>Основы аналитики данных в Пандас (Pandas)</h5>
+									<div>
+										<p>Онлайн, 72 акад. час.</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>ТехноРеСтарт</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item lifelong">
+								<a href="./program.html">
+									<h5>Умное качество</h5>
+									<div>
+										<p>Онлайн/Очно</p>
+										<p>30 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Интеллектуальная собственность: управление правами,
+										использование и правовая охрана
+									</h5>
+									<div>
+										<p>Онлайн, 32 акад. час.</p>
+										<p>8 000 р.</p>
+									</div>
+								</a>
+							</li>
+							<li class="cards-item">
+								<a href="./program.html">
+									<h5>
+										Гражданская оборона и единая государственная система
+										предупреждения и ликвидации чрезвычайных ситуаций (по
+										категориям)
+									</h5>
+									<div>
+										<p>Онлайн, 36 акад. час.</p>
+										<p>9 000 р.</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</main>
+		<script type="module" src="/src/main.js"></script>
+	</body>
 </html>

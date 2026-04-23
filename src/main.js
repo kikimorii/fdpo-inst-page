@@ -477,48 +477,53 @@ document.addEventListener('DOMContentLoaded', () => {
 		);
 	});
 
-	document.querySelectorAll('.cards-title_switch').forEach((switchContainer) => {
-		const buttons = switchContainer.querySelectorAll('button');
-		const component = switchContainer.closest('.cards');
-		const lists = component.querySelectorAll('.cards-content_list');
+	document
+		.querySelectorAll('.cards-title_switch')
+		.forEach((switchContainer) => {
+			const buttons = switchContainer.querySelectorAll('button');
+			const component = switchContainer.closest('.cards');
+			const lists = component.querySelectorAll('.cards-content_list');
 
-		// Получаем максимальное количество элементов из data-атрибута компонента
-		// По умолчанию 4
-		const maxItems = parseInt(component.dataset.maxItems) || 4;
+			// Получаем максимальное количество элементов из data-атрибута компонента
+			// По умолчанию 4
+			const maxItems = parseInt(component.dataset.maxItems) || 4;
 
-		// Для каждой кнопки находим соответствующий список по data-target
-		buttons.forEach((btn, idx) => {
-			// Получаем индекс списка из data-target или используем индекс кнопки
-			const targetIndex = btn.dataset.target ? parseInt(btn.dataset.target) : idx;
-			const targetList = lists[targetIndex];
+			// Для каждой кнопки находим соответствующий список по data-target
+			buttons.forEach((btn, idx) => {
+				// Получаем индекс списка из data-target или используем индекс кнопки
+				const targetIndex = btn.dataset.target
+					? parseInt(btn.dataset.target)
+					: idx;
+				const targetList = lists[targetIndex];
 
-			if (!targetList) return; // Если список не найден, пропускаем
+				if (!targetList) return; // Если список не найден, пропускаем
 
-			btn.addEventListener('click', function () {
-				// Активируем кнопку
-				buttons.forEach((b) => {
-					b.classList.remove('active');
-				});
-				this.classList.add('active');
+				btn.addEventListener('click', function () {
+					// Активируем кнопку
+					buttons.forEach((b) => {
+						b.classList.remove('active');
+					});
+					this.classList.add('active');
 
-				// Показываем все списки нужным образом
-				lists.forEach((list, i) => {
-					if (i === targetIndex) {
-						list.style.display = 'grid';
-						processList(list, maxItems);
-					} else {
-						list.style.display = 'none';
-					}
+					// Показываем все списки нужным образом
+					lists.forEach((list, i) => {
+						if (i === targetIndex) {
+							list.style.display = 'grid';
+							processList(list, maxItems);
+						} else {
+							list.style.display = 'none';
+						}
+					});
 				});
 			});
-		});
 
-		// Запускаем первую активную кнопку
-		const activeButton = component.querySelector('button.active') || buttons[0];
-		if (activeButton) {
-			activeButton.click();
-		}
-	});
+			// Запускаем первую активную кнопку
+			const activeButton =
+				component.querySelector('button.active') || buttons[0];
+			if (activeButton) {
+				activeButton.click();
+			}
+		});
 
 	let currentModal = null;
 
@@ -531,7 +536,9 @@ document.addEventListener('DOMContentLoaded', () => {
 	}
 
 	document.querySelectorAll('.projects_wrapper').forEach((wrapper) => {
-		const projectButtons = wrapper.querySelectorAll('.projects-list_item button');
+		const projectButtons = wrapper.querySelectorAll(
+			'.projects-list_item button',
+		);
 		const projectContents = wrapper.querySelectorAll('.projects-content > div');
 		const projectsContent = wrapper.querySelector('.projects-content');
 		const projectsList = wrapper.querySelector('.projects-list');

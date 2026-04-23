@@ -3,7 +3,7 @@
   "jsxSingleQuote": true,
   "arrowParens": "always",
   "max-len": ["error", 140, 2],
-  "tabWidth": 1,
+  "tabWidth": 2,
   "useTabs": true,
   "semi": true,
   "trailingComma": "all",

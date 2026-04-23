@@ -1,0 +1,17 @@
+@layer components {
+	.introcards {
+		@apply flex flex-col sm:flex-row gap-4 sm:overflow-x-auto pb-2 sm:snap-x sm:snap-mandatory z-10 pt-12 sm:pt-20;
+	}
+
+	.introcards__item {
+		@apply sm:w-[300px] bg-white rounded-xl p-5 snap-start shrink-0;
+
+		& h4 {
+			@apply font-semibold mb-2;
+		}
+
+		& p {
+			@apply text-sm text-gray-600;
+		}
+	}
+}
