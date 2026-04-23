@@ -1,0 +1,31 @@
+@layer components {
+    .steps__line {
+        @apply absolute left-5 top-0 w-[2px] h-full bg-gray-300 md:top-5 md:left-0 md:w-full md:h-[2px];
+    }
+
+    .steps__list {
+        @apply flex flex-col md:grid md:grid-cols-4 gap-5 md:gap-7 relative;
+    }
+
+    .steps__item {
+        @apply flex md:block items-start md:items-center gap-4 md:gap-0;
+    }
+
+    .steps__marker {
+        @apply relative z-10 mb-4;
+    }
+
+    .steps__number {
+        @apply w-10 h-10 bg-salmon-500 text-white rounded-full flex items-center justify-center font-semibold;
+    }
+
+    .steps__title {
+        @apply font-semibold text-base md:text-lg mb-1 md:mb-2;
+    }
+
+    .steps__text {
+        @apply text-gray-600 text-base leading-relaxed;
+    }
+
+
+}
