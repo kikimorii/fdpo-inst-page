@@ -1,0 +1,17 @@
+@layer components {
+	.autor__content {
+		@apply flex flex-col sm:flex-row gap-7 sm:gap-20;
+	}
+
+	.autor__info {
+		@apply flex flex-col items-center text-center sm:max-w-[350px];
+
+		& small {
+			@apply text-white-500;
+		}
+
+		& img {
+			@apply aspect-square size-50 object-cover rounded-full;
+		}
+	}
+}
