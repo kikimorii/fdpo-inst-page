@@ -1,10 +1,12 @@
 @layer components {
 	.introcards {
-		@apply flex flex-col sm:flex-row gap-4 sm:overflow-x-auto pb-2 sm:snap-x sm:snap-mandatory z-10 pt-12 pb-5 sm:pt-20;
+		/*@apply flex flex-col sm:flex-row gap-4 sm:overflow-x-auto sm:snap-x sm:snap-mandatory z-10 flex-wrap justify-around ;*/
+		@apply flex justify-center gap-5 pt-12 pb-5 sm:pt-20 flex-wrap;
 	}
 
 	.introcards__item {
-		@apply sm:w-[300px] bg-white rounded-xl p-5 snap-start shrink-0 z-10;
+		/*@apply sm:w-1/2 bg-white rounded-xl p-5 snap-start shrink-0 z-10;*/
+		@apply w-full md:w-4/10 bg-white rounded-xl p-5 z-10;
 
 		& h4 {
 			@apply font-semibold mb-2;
