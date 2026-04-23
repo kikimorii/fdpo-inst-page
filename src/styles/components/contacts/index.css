@@ -1,33 +1,41 @@
 @layer components {
-	.contacts {
-		@apply py-9;
-	}
-	.contacts a {
-		@apply text-white-500 hover:text-white-600 underline;
-	}
-	.contacts small {
-		@apply text-white-500;
-	}
-	.contacts h4 {
-		@apply font-normal;
-	}
-	.contact__info {
-		@apply flex flex-col;
-	}
-	.contact__name figure {
-		@apply mb-2;
+    .contacts {
+        @apply py-9;
 
-		& img {
-			@apply size-40 object-cover;
-		}
-	}
-	.contact__name {
-		@apply flex flex-col items-center text-center pb-2;
-	}
-	.contact {
-		@apply flex flex-col items-center text-center w-full sm:w-[250px] md:w-[320px] px-5;
-	}
-	.contacts__container {
-		@apply flex flex-wrap justify-center gap-15;
-	}
+        & a {
+            @apply text-white-500 hover:text-white-600 underline;
+        }
+
+        & small {
+            @apply text-white-500;
+        }
+
+        & h4 {
+            @apply font-normal;
+        }
+    }
+
+    .contact__info {
+        @apply flex flex-col;
+    }
+
+    .contact__name {
+        @apply flex flex-col items-center text-center pb-2;
+
+        & figure {
+            @apply mb-2;
+
+            & img {
+                @apply size-40 object-cover;
+            }
+        }
+    }
+
+    .contact {
+        @apply flex flex-col items-center text-center w-full sm:w-[250px] md:w-[320px] px-5;
+    }
+
+    .contacts__container {
+        @apply flex flex-wrap justify-center gap-15;
+    }
 }

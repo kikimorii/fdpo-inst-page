@@ -2,15 +2,15 @@
 @import './content.css';
 
 @layer base {
-	button {
-		cursor: pointer;
-	}
+    button {
+        cursor: pointer;
+    }
 
-	main {
-		@apply font-ibm-plex text-gray-main;
-	}
+    main {
+        @apply font-ibm-plex text-gray-main;
+    }
 
-	a {
-		@apply text-salmon-main hover:text-salmon-600;
-	}
+    a {
+        @apply text-salmon-main hover:text-salmon-600;
+    }
 }
