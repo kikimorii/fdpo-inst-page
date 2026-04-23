@@ -13,5 +13,9 @@
 		& img {
 			@apply aspect-square size-50 object-cover rounded-full;
 		}
+
+		& figure {
+			@apply flex justify-center sm:w-50 md:w-[350px];
+		}
 	}
 }
