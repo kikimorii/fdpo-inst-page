@@ -1,27 +1,31 @@
 @layer components {
-    .form {}
+	.form {
+		& iframe {
+			@apply focus:outline-0;
+		}
+	}
 
-    .form__container {
-        @apply flex flex-col gap-6 items-center;
-    }
+	.form__container {
+		@apply flex flex-col gap-6 items-center;
+	}
 
-    .form__wrapper {
-        @apply w-full sm:w-sm md:w-xl;
-    }
+	.form__wrapper {
+		@apply w-full sm:w-sm md:w-xl;
+	}
 
-    .form__list {
-        @apply flex flex-col gap-4;
-    }
+	.form__list {
+		@apply flex flex-col gap-4;
+	}
 
-    .form__field {
-        @apply flex flex-col gap-2;
-    }
+	.form__field {
+		@apply flex flex-col gap-2;
+	}
 
-    .form__input {
-        @apply p-4  rounded-xl focus:outline-none;
-    }
+	.form__input {
+		@apply p-4  rounded-xl focus:outline-none;
+	}
 
-    .form__button {
-        @apply text-center my-0 mx-auto mt-6
-    }
+	.form__button {
+		@apply text-center my-0 mx-auto mt-6;
+	}
 }

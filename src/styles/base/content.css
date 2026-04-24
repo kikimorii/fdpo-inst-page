@@ -1,41 +1,41 @@
 @layer base {
-    .content {
-        @apply relative z-1 py-9 sm:py-18 bg-white;
+	.content {
+		@apply relative z-1 py-9 sm:py-18 bg-white;
 
-        & h2 {
-            @apply pb-4 sm:pb-7;
-        }
+		& h2 {
+			@apply pb-4 sm:pb-7;
+		}
 
-        & h2:not(:first-child) {
-            @apply pt-4;
-        }
+		& h2:not(:first-child) {
+			@apply pt-4;
+		}
 
-        & p {
-            @apply pb-2;
-        }
+		& p {
+			@apply pb-2;
+		}
 
-        & ul {
-            @apply list-disc ml-6;
-        }
+		& ul {
+			@apply list-disc ml-6;
+		}
 
-        & ol {
-            @apply list-decimal ml-6;
-        }
+		& ol {
+			@apply list-decimal ml-6;
+		}
 
-        & a {
-            @apply underline;
-        }
+		& a {
+			@apply underline !text-salmon-main;
+		}
 
-        & .link-button {
-            @apply flex items-center py-1.5 px-4 border border-salmon-main rounded-xl hover:bg-salmon-opacity-100 no-underline;
+		& .link-button {
+			@apply flex items-center py-1.5 px-4 border border-salmon-main rounded-xl hover:bg-salmon-opacity-100 no-underline;
 
-            &.filled {
-                @apply bg-salmon-main;
-            }
-        }
+			&.filled {
+				@apply bg-salmon-main;
+			}
+		}
 
-        & .link-button i {
-            @apply text-3xl ml-4;
-        }
-    }
+		& .link-button i {
+			@apply text-3xl ml-4;
+		}
+	}
 }
